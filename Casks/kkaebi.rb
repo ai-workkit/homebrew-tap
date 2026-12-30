@@ -1,6 +1,6 @@
 cask "kkaebi" do
-  version "0.141.1"
-  sha256 "6bfb0b0244fe9383eb5a5507ae07841fad6e6ab6a39a61b12f376b61b8139443"
+  version "0.142.0"
+  sha256 "555cc843414bc638ab1e8d719bb628f02b611ad6cd34697c222fa3adead299cf"
 
   url "https://github.com/ai-workkit/kkaebi/releases/download/v#{version}/Kkaebi-#{version}.dmg"
   name "Kkaebi"
@@ -13,6 +13,7 @@ cask "kkaebi" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
